@@ -1,0 +1,25 @@
+.grid{
+    display: grid;
+    grid-template-columns: 150px auto;
+    grid-template-rows: 80px 100px 50px;
+    
+    gap:10px;
+    
+}
+.header{
+    background-color: orange;
+    display: grid;
+    grid-column: span 2;
+}
+.sidebar{
+    background-color: rgb(111, 188, 111);
+}
+.maincontent{
+    background-color: rgb(189, 131, 244);  
+}
+.footer{
+    background-color: gray;
+    display: grid;
+    grid-column: 1/3;
+    
+}

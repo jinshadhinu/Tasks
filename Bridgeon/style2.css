@@ -1,0 +1,43 @@
+.container{
+            background-color: lightgray;
+            padding: 60px;
+            position: relative;
+            height: 550px;
+            border: 1px solid lightgray; 
+            margin: 20px;  
+            width: 900px; 
+        }
+        .form-container{
+    
+            background-color: rgb(177, 47, 248);
+            padding: 20px;
+            padding-left: 100px;
+            width: 400px;
+            position:relative;
+            top: 0;
+            left: 0;
+            right: 20%;
+            height: 450px;
+            width: 300px;
+            bottom: 500px;
+            color: white;
+            border: 1px solid rgb(164, 25, 153);
+           
+        }
+        .content{
+            background-color: rgb(42, 36, 228);
+            padding: 20px;
+            position: relative;
+            width: 300px;
+            bottom: 490px;
+            left: 600px;
+            right: 10px;
+            height: 450px;
+            color: white;
+            border: 1px solid rgb(25, 25, 164);
+            
+            
+        }
+        .form{
+            padding: 20px;
+        }
